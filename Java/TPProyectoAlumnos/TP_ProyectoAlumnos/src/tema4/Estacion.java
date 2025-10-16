@@ -1,0 +1,24 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package tema4;
+
+import PaqueteLectura.GeneradorAleatorio;
+
+public abstract class Estacion {
+        private String nombre;
+        private int latitud;
+        private int longitud;
+
+        
+        public Estacion(String unNombre, int unaLatitud, int unaLongitud){
+                this.nombre = unNombre;
+                this.latitud = unaLatitud;
+                this.longitud = unaLongitud;
+                
+        }
+        
+        
+}
